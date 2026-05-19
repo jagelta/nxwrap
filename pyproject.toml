@@ -1,0 +1,29 @@
+[project]
+name = "nxwrap"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "rich>=15.0.0",
+    "typer>=0.25.1",
+]
+
+# [build-system]
+# requires = ["hatchling"]
+# build-backend = "hatchling.build"
+
+# [project]
+# name = "nxwrap"
+# version = "0.1.0"
+# description = "A wrapper around NetExec for automated auth scanning"
+# readme = "README.md"
+# requires-python = ">=3.11"
+# license = { text = "MIT" }
+# dependencies = [
+#     "typer",
+#     "rich",
+# ]
+
+# [project.scripts]
+# nxwrap = "nxwrap.cli:app"  # this creates the CLI command
